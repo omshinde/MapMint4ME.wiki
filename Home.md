@@ -1,0 +1,71 @@
+Welcome to the gsoc17-MapMint4ME wiki!
+
+### Let's track-
+**Week 1**: 31/05/2017 - 04/06/2017
+* Studied about Table Module and Interoperability concepts.
+* Worked upon and fixed the error I was getting in the Distiller mode. 
+* Studied the user guide of MapMint for a complete understanding of the modules.
+* Did some data mining and found workshops featuring MapMint, ZOO-project, and MapServer. Checked some of the workshops.
+* Rectified the error with the Distiller module.
+* Continued studying Android development and concepts of JAVA. 
+
+* Task for upcoming days- 
+  1. The primary task, for now, is to publish the local data of my region using MapMint.
+  2. Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
+
+**Week 2**: 05/06/2017 - 11/06/2017
+* Published local data of **Mumbai, India** and **IIT Bombay, India** using MapMint. More information can be obtained by referring to the following [link](https://github.com/mapmint/mapmint/issues/8).
+* Setup the Tables and Importers module of MapMint.
+
+* Task for upcoming days- 
+  1. The primary task, for now, is to publish the tables using the Tables module using MapMint and access them from MapMint4ME.
+
+**Week 3**: 12/06/2017 - 18/06/2017
+* Published tables using Table Module of the MapMint successfully. 
+
+* Task for upcoming days- 
+  1. The published modules should be edited from the web interface (MapMint) as well as the Android application (MapMint4ME). So, I have to create **edition forms** using Tables module and access it from MapMint4ME. Also, some issues are needed to be resolved for the same. 
+
+**Week 4**: 19/06/2017 - 25/06/2017
+* Published tables using Tables Module of the MapMint successfully and rectified the issues.
+* Edited the tables stored in the database from the Tables management module of the MapMint web instance. More information available at the [link](https://github.com/mapmint/mapmint/issues/9).
+* Setup the MapMint4ME application in the Android Studio. Setup and connected with the local server for importing tables from the app, so that they can be edited from web instance as well as Android application.
+
+* Task for upcoming days- 
+  1. The primary task is to import the tables from the MapMint4ME application and then edit it. This will help in moving forward with the addition of audio/video capabilities in the app.
+
+Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map with MapMint: Google Summer of Code 2017](http://rajatshinde.blogspot.in/2017/07/mint-your-map-with-mapmint-google.html)
+
+**Week 5**: 26/06/2017 - 02/07/2017
+* Setup the [GetStatus](https://github.com/OSGeo/zoo-project/blob/master/zoo-project/zoo-services/utils/status/cgi-env/GetStatus.zcfg) service for my emulated Android device using the [ZOO-services](https://github.com/OSGeo/zoo-project/tree/master/zoo-project/zoo-services).
+
+* Task for upcoming days-
+  1. Now, the primary task is to connect the server of development machine to the MM4ME application in the emulated device.
+  2. To setup the sensor module including Temperature sensor, Humidity sensor and Smoke sensor which will help in SOS input support in the MapMint4ME.
+
+**Week 6**: 03/07/2017 - 09/07/2017
+* Was able to connect the development server of my machine to the application from the emulated device.
+* Studied about the sensors(temperature, humidity, and smoke) ans microcontroller.
+
+* Task for upcoming days-
+  1. Currently, I am stuck in the [issue](https://pastebin.com/raw/NwKjJ3dn). If this is rectified, then I will be able to setup the database in the MM4ME application.
+
+
+### References
+These are the links which I found useful.
+
+* [Course on Android development for Beginners](https://classroom.udacity.com/courses/ud837)
+* [Android references](https://developer.android.com/index.html)
+* [Styling Android](https://blog.stylingandroid.com/)
+* [Vocab glossary for Android](https://developers.google.com/android/for-all/vocab-words/?hl=en)
+* [MapMint presentation 2012](https://pt.slideshare.net/djayzen/mapmint-foss4gcee-2012-presentation)
+* [https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio](https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio)
+* [Reference for networking and connecting localhost from emulator](https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-address)
+* [SQLite online Manager](https://sqliteonline.com/)- It can be used to see the details of your SQLite database online.
+* [Connecting Android emulated device to Localhost](http://www.bradcurtis.com/hosts-files-and-the-google-android-emulator/)
+* [Checking service's status for CLI](http://droptips.com/quick-command-to-check-the-status-of-a-url-linux-bsd-os-x)
+
+
+The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
+
+Note: The project is under development and the wiki will be updated regularly. So, keep visiting! :)
