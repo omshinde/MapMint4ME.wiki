@@ -50,6 +50,7 @@ Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map
 * Task for upcoming days-
   1. Currently, I am stuck in the [issue](https://pastebin.com/raw/NwKjJ3dn). If this is rectified, then I will be able to setup the database in the MM4ME application.
 
+Issues: 1. The Camera in the emulator is creating permission error while performing the video recording. 
 
 ### References
 These are the links which I found useful.
