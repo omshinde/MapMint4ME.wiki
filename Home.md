@@ -45,10 +45,20 @@ Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map
 
 **Week 6**: 03/07/2017 - 09/07/2017
 * Was able to connect the development server of my machine to the application from the emulated device.
-* Studied about the sensors(temperature, humidity, and smoke) ans microcontroller.
+* Studied about the sensors(temperature, humidity, and smoke) and microcontroller.
 
 * Task for upcoming days-
   1. Currently, I am stuck in the [issue](https://pastebin.com/raw/NwKjJ3dn). If this is rectified, then I will be able to setup the database in the MM4ME application.
+
+**Week 7**: 10/07/2017 - 16/07/2017
+* Successfully imported tables from the MapMint4ME. Also, I was able to edit the tables from the application. more details are available at: [Link](https://github.com/mapmint/mapmint/issues/10). 
+* Completed HTML file(camera.html) for video input. [Link to commit](https://github.com/omshinde/MapMint4ME/commit/c1d4f80ddc3f1d297cff174762f521e662dc6a46)
+* Completed functions for audio and video input support in the MapMint4ME.java. [Link to commit](https://github.com/omshinde/MapMint4ME/commit/7bd0b2ae44d2415c600f5589a7d64aded445fce1)
+
+* Task for upcoming days-
+  1. Solve issues related to audio and video support java files.
+  2. Store the captured media from the app to the database.
+  3. Complete JavaScript files for audio and video support.
 
 Issues: 1. The Camera in the emulator is creating permission error while performing the video recording. 
 
