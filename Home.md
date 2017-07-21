@@ -75,6 +75,8 @@ These are the links which I found useful.
 * [SQLite online Manager](https://sqliteonline.com/)- It can be used to see the details of your SQLite database online.
 * [Connecting Android emulated device to Localhost](http://www.bradcurtis.com/hosts-files-and-the-google-android-emulator/)
 * [Checking service's status for CLI](http://droptips.com/quick-command-to-check-the-status-of-a-url-linux-bsd-os-x)
+* [Android Webviews and GetUserMedia: Blog](http://www.flapjacksandcode.com/blog/2015/2/17/android-webviews-getusermedia-putting-it-all-together)
+* [Android Web app using Android Webvie: A good tutorial](http://tutorials.jenkov.com/android/android-web-apps-using-android-webview.html#calling-from-javascript-to-the-android-web-app)
 
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
