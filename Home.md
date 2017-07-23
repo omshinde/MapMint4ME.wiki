@@ -60,7 +60,16 @@ Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map
   2. Store the captured media from the app to the database.
   3. Complete JavaScript files for audio and video support.
 
-Issues: 1. The Camera in the emulator is creating permission error while performing the video recording. 
+Issues: 1. The Camera in the emulator is creating permission error while performing the video recording. (Solved)
+
+**Week 8**: 17/07/2017 - 23/07/2017
+* Added HTML files for audio input support. The details can be obtained by following the [link](https://github.com/omshinde/MapMint4ME/commit/b97458fab44a2030c81c25107a1148c647359d46).
+* Updated JS files for video recording. The details can be obtained by following the [link](https://github.com/omshinde/MapMint4ME/commit/7db691f57bb6cb04c2983011607cd56d0d97d4ce).
+* Setup and calibrated sensors (DHT 11-Temperature and humidity, & MQ 2-Gas sensor) and Bluetooth module (HC- 05). The details can be obtained by following the [link](https://github.com/omshinde/MapMint4ME/tree/gsoc-2017-SOS/SOS).
+
+* Task for upcoming days-
+  1. Store the captured media from the app to the database and publish it from the MapMint4ME.
+  2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
 ### References
 These are the links which I found useful.
