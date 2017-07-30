@@ -71,6 +71,15 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   1. Store the captured media from the app to the database and publish it from the MapMint4ME.
   2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
+**Week 8**: 24/07/2017 - 30/07/2017
+* Made changes to MapMint4ME.java for rectifying **NullPointerException** error in audio recording functions.
+* Read about storing audio/ video files as BLOB (Binary format) in embedded database of Android application. Also, read about SQLite databases. (Some of the links have been added to the references below.)
+
+* Task for upcoming days-
+  1. Store the captured media from the app to the embedded database in BLOB format.
+  2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
+
+
 ### References
 These are the links which I found useful.
 
@@ -88,6 +97,10 @@ These are the links which I found useful.
 * [Android Web app using Android Webvie: A good tutorial](http://tutorials.jenkov.com/android/android-web-apps-using-android-webview.html#calling-from-javascript-to-the-android-web-app)
 * [Storing Audio/Video/Text files in SQLitedatabase](http://easy-android.blogspot.in/2012/10/store-image-audio-video-in-database.html)
 * [Lunar Monk's Blog to store image as BLOB](https://lunarmonk.wordpress.com/2011/06/13/android-sqlite-story-of-a-blob/)
+* Some stack overflow answers: 
+    1. [https://stackoverflow.com/questions/42594958/attempt-to-invoke-virtual-method-void-android-media-mediarecorder-prepare-on](https://stackoverflow.com/questions/42594958/attempt-to-invoke-virtual-method-void-android-media-mediarecorder-prepare-on) 
+    2. [https://stackoverflow.com/questions/218384/what-is-a-nullpointerexception-and-how-do-i-fix-it](https://stackoverflow.com/questions/218384/what-is-a-nullpointerexception-and-how-do-i-fix-it)
+    3. [https://stackoverflow.com/questions/27420945/java-lang-nullpointerexception-attempt-to-invoke-virtual-method-on-a-null-objec](https://stackoverflow.com/questions/27420945/java-lang-nullpointerexception-attempt-to-invoke-virtual-method-on-a-null-objec)
 
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
