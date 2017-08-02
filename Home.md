@@ -101,6 +101,8 @@ These are the links which I found useful.
     1. [https://stackoverflow.com/questions/42594958/attempt-to-invoke-virtual-method-void-android-media-mediarecorder-prepare-on](https://stackoverflow.com/questions/42594958/attempt-to-invoke-virtual-method-void-android-media-mediarecorder-prepare-on) 
     2. [https://stackoverflow.com/questions/218384/what-is-a-nullpointerexception-and-how-do-i-fix-it](https://stackoverflow.com/questions/218384/what-is-a-nullpointerexception-and-how-do-i-fix-it)
     3. [https://stackoverflow.com/questions/27420945/java-lang-nullpointerexception-attempt-to-invoke-virtual-method-on-a-null-objec](https://stackoverflow.com/questions/27420945/java-lang-nullpointerexception-attempt-to-invoke-virtual-method-on-a-null-objec)
+    4. [Solving the java-NullPointerException for invoking camera for video recording from the MapMint4ME 1](https://stackoverflow.com/questions/30896130/fileprovider-crash-npe-attempting-to-invoke-xmlresourceparser-on-a-null-string).
+    5. [Solving the java-NullPointerException for invoking camera for video recording from the MapMint4ME 2](https://github.com/anjlab/android-inapp-billing-v3/issues/166)
 
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
