@@ -71,7 +71,7 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   1. Store the captured media from the app to the database and publish it from the MapMint4ME.
   2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
-**Week 8**: 24/07/2017 - 30/07/2017
+**Week 9**: 24/07/2017 - 30/07/2017
 * Made changes to MapMint4ME.java for rectifying **NullPointerException** error in audio recording functions.
 * Read about storing audio/ video files as BLOB (Binary format) in embedded database of Android application. Also, read about SQLite databases. (Some of the links have been added to the references below.)
 
@@ -79,6 +79,12 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   1. Store the captured media from the app to the embedded database in BLOB format.
   2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
+**Week 10**: 31/07/2017 - 06/08/2017
+* Added video recording capability to the Edit tab of MapMint4ME.
+
+* Task for upcoming days-
+  1. Store the captured media from the app to the embedded database in BLOB format.
+  2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
 ### References
 These are the links which I found useful.
