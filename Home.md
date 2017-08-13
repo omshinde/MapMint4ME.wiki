@@ -86,6 +86,14 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   1. Store the captured media from the app to the embedded database in BLOB format.
   2. Combine the sensors and the Bluetooth module as a single SOS unit. Transfer sensor data to the MapMint4ME application.
 
+**Week 11**: 07/08/2017 - 13/08/2017
+* Completed Video recording functionality for EDIT tab of MapMint4ME. The recorded video now gets stored in binary format in the embedded database of MapMint4ME. The details can be obtained by following the [link](https://github.com/omshinde/MapMint4ME/commit/cc451121f7a24539d09e9495c070547b5dc2274c).
+* Setup the Bluetooth module (HC-05) successfully. 
+
+* Task for upcoming days-
+  1. Complete the SOS input capability. The data transferred from the Sensors should be accessed from the MapMint4ME. 
+  2. Complete the documentation and prepare for the final project submission.
+
 ### References
 These are the links which I found useful.
 
