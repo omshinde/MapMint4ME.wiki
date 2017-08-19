@@ -95,9 +95,9 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   2. Complete the documentation and prepare for the final project submission.
 
 **Week 12**: 14/08/2017 - 20/08/2017
-* Completed GetSos.java class for getting SOS readings from the SOS module.
+* Completed GetSos.java class for getting SOS readings from the SOS module. The details can be obtained by following the [link](https://github.com/omshinde/MapMint4ME/commit/5c8d2f65b0c2c1168fa176aba2e64bad0c93f906). 
 * Completed and tested SOS input support in the real device- Xiaomi Redmi 3S prime 
-* Worked on documentation
+* Started working on documentation
 
 * Task for upcoming days-
   1. Complete the documentation and prepare for the final project submission.
