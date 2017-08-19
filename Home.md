@@ -101,6 +101,7 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
 
 * Task for upcoming days-
   1. Complete the documentation and prepare for the final project submission.
+  2. If time permits, work with the export functionality. 
 
 ### References
 These are the links which I found useful.
