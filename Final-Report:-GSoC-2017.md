@@ -1,6 +1,6 @@
 # Adding Audio/Video and SOS input support to the MapMint4ME
 ## Google Summer of Code 2017
-<Insert MapMint4ME logo here>
+
 * Author   - Rajat Shinde
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
 * Mentor 2 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/User:Sittichai_choosumrong)
