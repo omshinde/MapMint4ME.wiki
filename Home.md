@@ -94,6 +94,14 @@ Issues: 1. The Camera in the emulator is creating permission error while perform
   1. Complete the SOS input capability. The data transferred from the Sensors should be accessed from the MapMint4ME. 
   2. Complete the documentation and prepare for the final project submission.
 
+**Week 12**: 14/08/2017 - 20/08/2017
+* Completed GetSos.java class for getting SOS readings from the SOS module.
+* Completed and tested SOS input support in the real device- Xiaomi Redmi 3S prime 
+* Worked on documentation
+
+* Task for upcoming days-
+  1. Complete the documentation and prepare for the final project submission.
+
 ### References
 These are the links which I found useful.
 
