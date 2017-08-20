@@ -15,13 +15,14 @@
 
 ### Abstract
 
-MapMint4ME is an Android application for [MapMint](http://mapmint.com/) web-service. MapMint is an internet-based **Geographic Information System** (GIS), which is designed to facilitate deployment of **Spatial Data Infrastructure** (SDI). An interactive relationship between geographic data, metadata, tools, and the users to use the spatial information in an efficient and flexible way defines a Spatial Data Infrastructure. MapMint4ME brings this capability to a mobile platform.
+MapMint is an internet-based **Geographic Information System** (GIS), which is designed to facilitate deployment of **Spatial Data Infrastructure** (SDI). In an SDI, geographic data, metadata, tools, and the users are connected in an interactive manner in a framework so as to use the spatial information in an efficient and flexible way.
 MapMint combines various different software in a complete and coherent web mapping platform. These web-services are built on top of the [ZOO-Project](http://zoo-project.org/). The ZOO-Project is an SDI manager which helps users in building their own maps and web-applications. The ZOO-Project at the heart is capable of deploying WPS data processing services, efficiently and easily. For this, it uses, [MapServer](http://mapserver.org/) as the [Open Geospatial Consortium](http://www.opengeospatial.org/ogc) (OGC) services engine. MapServer provides the following functionalities:
 * [Web Map Service](http://www.opengeospatial.org/standards/wms) - Visualization and Analysis of geographical data
 * [Web Coverage Service](http://www.opengeospatial.org/standards/wcs) - Accessing Image data
 * [Web Feature Service](http://www.opengeospatial.org/standards/wfs) - Accessing geographic data in vector format
 
-MapMint services provide a user-friendly interface to interact with these web services, ranging from a simple map display to complex geographical operations.
+MapMint services provide a user-friendly interface to interact with these web services, ranging from a simple map display to complex geographical operations. MapMint4ME is an Android application for [MapMint](http://mapmint.com/) web-services which is used for field data collection. 
+
 The aim of this project was to include audio, video, and SOS input capability to the MapMint4ME. The motivation behind the project was to provide users not only with a capability to store audio/video inputs but also to access **Sensor Observation Services (SOS)** data directly from the MapMint4ME. This will help a lot in monitoring remote locations by obtaining sensor readings from the sensors deployed at a remote location. Also, audio and video data are important features for creating an instance of the real world scenario. But, with pros comes cons too. The challenges for successful implementation can be of size. Even if the captured video files are stored in the binary format as BLOBS in the embedded database, the application size increases as the video size increases. 
 
 ### MapMint4ME before GSoC 2017:
