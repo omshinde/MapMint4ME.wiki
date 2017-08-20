@@ -1,12 +1,17 @@
 # Adding Audio/Video and SOS input support to the MapMint4ME
+
+<p align="left">
+<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/MapMInt4ME_logo.jpg" width="50" height="50">
+</p>
+
 ## Google Summer of Code 2017
 
 * Author   - Rajat Shinde
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
 * Mentor 2 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/User:Sittichai_choosumrong)
 * Mentor 3 - [Milan Antonovic](https://wiki.osgeo.org/wiki/Milan_Antonovic) 
-* Organization - OSGeo, MapMint
-* Developer Community - The Zoo Project
+* Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
+* Developer Community - [The Zoo Project](http://www.zoo-project.org/)
 
 ### Abstract
 
@@ -17,14 +22,30 @@ MapMint combines various different software in a complete and coherent web mappi
 * [Web Feature Service](http://www.opengeospatial.org/standards/wfs) - Accessing geographic data in vector format
 
 MapMint services provide a user-friendly interface to interact with these web services, ranging from simple map display to complex geographical operations.
-The aim of this project was to include audio/video and SOS input capability to the MapMint4ME. The motivation behind the project was to provide users not only with a capability to store audio/video inputs but also to access Sensor Observation Services (SOS) data directly from the MapMint4ME. This will help a lot in monitoring remote locations by obtaining sensor readings from the sensors deployed at a remote location. Also, audio and video data are important features for creating an instance of the real world scenario. But, with pros comes cons too. The challenges for successful implementation can be of size. Even if the captured video files are stored in binary format as BLOBS in the embedded database, the application size increases as the video size increases. 
+The aim of this project was to include audio/video and SOS input capability to the MapMint4ME. The motivation behind the project was to provide users not only with a capability to store audio/video inputs but also to access **Sensor Observation Services (SOS)** data directly from the MapMint4ME. This will help a lot in monitoring remote locations by obtaining sensor readings from the sensors deployed at a remote location. Also, audio and video data are important features for creating an instance of the real world scenario. But, with pros comes cons too. The challenges for successful implementation can be of size. Even if the captured video files are stored in binary format as BLOBS in the embedded database, the application size increases as the video size increases. 
 
-#### MapMint4ME before GSoC 2017:
+### MapMint4ME before GSoC 2017:
 
 MapMint4ME is an android application with the capability to record data on the field without internet connectivity. It gave users the facility to store any kind of alphanumeric data. Users were able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server.
 
-#### My changes through this project:
-In addition to the above mentioned capabilities, now users are able to store media files too. More importantly, sensor data can be obtained directly in the app. I used Temperature and Humidity sensor(DHT 11), Gas and Smoke sensor(MQ2), and the Bluetooth module(HC-05) along with Arduino UNO as the SOS module.
+### My changes through this project:
+In addition to the above mentioned capabilities, now users are able to store media files too. More importantly, sensor data can be obtained directly in the app. I used **Temperature and Humidity sensor(DHT 11)**, **Gas and Smoke sensor(MQ2)**, and the **Bluetooth module(HC-05)** along with **Arduino UNO** as the SOS module.
+After this project, the modified MapMint architecture can be thought of as shown in the following image:
 
-#### Future opportunities:
+<p align="center">
+<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/Modified_Arch_Mapmint.png" width="600" height="600">
+</p>
+
+### Future opportunities:
 The range of Bluetooth module is limited. A future work involves accessing data from a remote SOS station. For this, the sensor readings will be required to upload on the internet, and then that data will be accessed and monitored through the Android app.
+
+### Let's see some examples
+The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the below link.
+[Examples of Audio/Video and SOS input support](https://github.com/omshinde/MapMint4ME/tree/gsoc-2017-camera/examples#examples-of-audiovideo-and-sos-input-support)
+
+### Link to commit history
+All the changes made by me during GSoC 2017 can be followed through the below link to commit history.
+[Commit history](https://github.com/omshinde/MapMint4ME/commits/gsoc-2017-camera)
+
+### What's left?
+* The audio/video data files and SOS data values, which are stored in tables, should be exported back to the MapMint. The exported values can be published on the map and analysed.
