@@ -32,6 +32,7 @@ MapMint4ME is an android application with the capability to record data on the f
 In addition to the above-mentioned capabilities, now users are able to store media files too. More importantly, sensor data can be obtained directly in the app. I used **Temperature and Humidity sensor(DHT 11)**, **Gas and Smoke sensor(MQ2)**, and the **Bluetooth module(HC-05)** along with **Arduino UNO** as the SOS module.
 After this project, the modified MapMint architecture can be thought of as shown in the following image:
 
+<h5 align="center"> Modified architecture after including audio, video, and SOS input support in the MapMint4ME</h5><br>
 <p align="center">
 <img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/Modified_Arch_Mapmint.png" width="600" height="450">
 </p>
