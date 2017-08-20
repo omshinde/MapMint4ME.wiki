@@ -1,4 +1,4 @@
-# Adding Audio/Video and SOS input support to the MapMint4ME
+# Adding Audio, Video, and SOS input support to the MapMint4ME
 
 <p align="left">
 <img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/MapMInt4ME_logo.jpg" width="50" height="50">
