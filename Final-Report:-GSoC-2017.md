@@ -21,7 +21,7 @@ MapMint combines various different software in a complete and coherent web mappi
 * [Web Coverage Service](http://www.opengeospatial.org/standards/wcs) - Accessing Image data
 * [Web Feature Service](http://www.opengeospatial.org/standards/wfs) - Accessing geographic data in vector format
 
-MapMint services provide a user-friendly interface to interact with these web services, ranging from a simple map display to complex geographical operations. MapMint4ME is an Android application for [MapMint](http://mapmint.com/) web-services which is used for field data collection. 
+MapMint services provide a user-friendly interface to interact with these web services, ranging from a simple map display to complex geographical operations. MapMint4ME is an Android application for field data collection used for [MapMint](http://mapmint.com/) web-services.
 
 The aim of this project was to include audio, video, and SOS input capability to the MapMint4ME. The motivation behind the project was to provide users not only with a capability to store audio/video inputs but also to access **Sensor Observation Services (SOS)** data directly from the MapMint4ME. This will help a lot in monitoring remote locations by obtaining sensor readings from the sensors deployed at a remote location. Also, audio and video data are important features for creating an instance of the real world scenario. But, with pros comes cons too. The challenges for successful implementation can be of size. Even if the captured video files are stored in the binary format as BLOBS in the embedded database, the application size increases as the video size increases. 
 
