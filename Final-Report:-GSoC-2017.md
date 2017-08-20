@@ -26,7 +26,7 @@ The aim of this project was to include audio, video, and SOS input capability to
 
 ### MapMint4ME before GSoC 2017:
 
-MapMint4ME is an android application with the capability to record data on the field without internet connectivity. It gave users the facility to store any kind of alphanumeric data. Users were able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server.
+MapMint4ME is an android application with the capability to record data on the field without internet connectivity. It gives users the facility to store any kind of alphanumeric data. Users are able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server.
 
 ### My changes through this project:
 In addition to the above-mentioned capabilities, now users are able to store media files too. More importantly, sensor data can be obtained directly in the app. I used **Temperature and Humidity sensor(DHT 11)**, **Gas and Smoke sensor(MQ2)**, and the **Bluetooth module(HC-05)** along with **Arduino UNO** as the SOS module.
