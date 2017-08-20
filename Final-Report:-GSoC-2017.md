@@ -40,11 +40,11 @@ After this project, the modified MapMint architecture can be thought of as shown
 The range of Bluetooth module is limited. A future work involves accessing data from a remote SOS station. For this, the sensor readings will be required to upload on the internet, and then that data will be accessed and monitored through the Android app.
 
 ### Let's see some examples
-The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the below link.
+The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the link.
 [Examples of Audio/Video and SOS input support](https://github.com/omshinde/MapMint4ME/tree/gsoc-2017-camera/examples#examples-of-audiovideo-and-sos-input-support)
 
 ### Link to commit history
-All the changes made by me during GSoC 2017 can be followed through the below link to commit history.
+All the changes made by me during GSoC 2017 can be followed through the below link, which directs to commit history.
 [Commit history](https://github.com/omshinde/MapMint4ME/commits/gsoc-2017-camera)
 
 ### What's left?
