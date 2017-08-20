@@ -11,7 +11,7 @@
 * Mentor 2 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/User:Sittichai_choosumrong)
 * Mentor 3 - [Milan Antonovic](https://wiki.osgeo.org/wiki/Milan_Antonovic) 
 * Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
-* Developer Community - [The Zoo Project](http://www.zoo-project.org/)
+* Developer Community - [The ZOO Project](http://www.zoo-project.org/)
 
 ### Abstract
 
