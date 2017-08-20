@@ -33,7 +33,7 @@ In addition to the above mentioned capabilities, now users are able to store med
 After this project, the modified MapMint architecture can be thought of as shown in the following image:
 
 <p align="center">
-<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/Modified_Arch_Mapmint.png" width="600" height="600">
+<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/Modified_Arch_Mapmint.png" width="600" height="450">
 </p>
 
 ### Future opportunities:
